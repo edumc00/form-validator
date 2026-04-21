@@ -1,0 +1,13 @@
+{
+  "name": "form-validator-oop",
+  "version": "1.0.0",
+  "description": "Llibreria de validació de formularis basada en Programació Orientada a Objectes",
+  "main": "src/FormValidator.js",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/FormValidator.test.js"
+  },
+  "keywords": ["validation", "forms", "oop", "javascript"],
+  "author": "",
+  "license": "MIT"
+}
